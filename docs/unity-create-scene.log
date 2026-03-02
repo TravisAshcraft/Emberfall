@@ -1,0 +1,45 @@
+Unity Editor version:    6000.3.7f1 (696ec25a53d1)
+Branch:                  6000.3/staging
+Build type:              Release
+Batch mode:              YES
+macOS version:           Version 26.2 (Build 25C56)
+Darwin version:          25.2.0
+Architecture:            arm64
+Running under Rosetta:   NO
+Available memory:        16384 MB
+Date:                    2026-02-27T22:12:26Z
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-travisashcraft" at "2026-02-27T22:12:26.629837Z"
+Launching external process: /Volumes/BlueStorage/Unity/Editor/6000.3.7f1/Unity.app/Contents/Resources/PackageManager/Server/UnityPackageManager
+
+COMMAND LINE ARGUMENTS:
+/Volumes/BlueStorage/Unity/Editor/6000.3.7f1/Unity.app/Contents/MacOS/Unity
+-batchmode
+-quit
+-projectPath
+/Volumes/BlueStorage/Projects/Emberfall/EmberfallUnity
+-executeMethod
+Emberfall.EditorTools.PlaytestSceneBuilderEditor.CreateMinimalPlaytestScene
+-logFile
+/Volumes/BlueStorage/Projects/Emberfall/docs/unity-create-scene.log
+Successfully changed project path to: /Volumes/BlueStorage/Projects/Emberfall/EmberfallUnity
+/Volumes/BlueStorage/Projects/Emberfall/EmberfallUnity
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              4e2730aac34149d0b55925e8e943683c
+  Correlation Id:          32d2304a14ab9194174ceb286ed8a731
+  External correlation Id: 7651895838772182452
+  Machine Id:              EnQFDeAKtB4BdYoGX68INqQPM10=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-travisashcraft" (connect: 0.00s, validation: 0.00s, handshake: 0.20s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-travisashcraft-notifications" at "2026-02-27T22:12:26.832147Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 20067194111151-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.21s
+[Package Manager] Server process was shutdown
