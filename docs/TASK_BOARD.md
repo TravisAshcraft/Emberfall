@@ -1,4 +1,4 @@
-# Emberfall Task Board (Live)
+﻿# Emberfall Task Board (Live)
 
 ## Status Key
 - TODO
@@ -8,7 +8,7 @@
 
 ---
 
-## Priority Pivot — 2D Playable Slice
+## Priority Pivot â€” 2D Playable Slice
 - [x] DONE Add 2D player controller (`PlayerController2D`) using `Rigidbody2D`
 - [x] DONE Add 2D combat controller (`CombatController2D`) using `Physics2D.OverlapCircleAll`
 - [x] DONE Add health reuse adapter (`Health2D`) on top of existing `Health`
@@ -21,17 +21,17 @@
 - [ ] TODO Replace temporary generated visuals with production sprites/animations
 - [ ] TODO Add authored enemy variants in 2D (archer/brute/boss behavior parity)
 
-## Milestone 1 — Combat Foundation
+## Milestone 1 â€” Combat Foundation
 - [x] DONE Player controller (top-down movement)
 - [x] DONE Camera follow + bounds (smooth follow + deadzone-lite + optional clamp in playtest builder)
 - [x] DONE Basic attack 3-hit combo
-- [ ] TODO Dash with i-frames
+- [ ] IN_PROGRESS Dash with i-frames
 - [ ] TODO Cleave skill + cooldown
 - [x] DONE Health/damage/death pipeline
 - [ ] TODO Floating damage numbers
 - [x] DONE Lightweight hit feedback placeholders (enemy flash + tiny knockback + optional camera shake hook)
 
-## Milestone 2 — Enemy & Room Slice
+## Milestone 2 â€” Enemy & Room Slice
 - [x] DONE Enemy AI state machine base
 - [x] DONE Grunt behavior
 - [ ] IN_PROGRESS Archer behavior
@@ -40,7 +40,7 @@
 - [x] DONE Room clear detection + door unlock
 - [ ] TODO Mini-map prototype
 
-## Milestone 3 — Run Generator + Progression
+## Milestone 3 â€” Run Generator + Progression
 - [ ] IN_PROGRESS Dungeon sequence generator (10-12 rooms)
 - [ ] TODO Chest + shrine interactions
 - [ ] IN_PROGRESS Loot item data model
@@ -49,7 +49,7 @@
 - [ ] IN_PROGRESS XP + level up options
 - [x] DONE Hub scene + run launch
 
-## Milestone 4 — Boss Loop Completion
+## Milestone 4 â€” Boss Loop Completion
 - [ ] IN_PROGRESS Boss arena + Ashfang controller
 - [ ] TODO Boss mechanics (slam/charge/adds)
 - [ ] TODO Victory screen + rewards
@@ -57,7 +57,7 @@
 - [ ] TODO Save/load profile (basic)
 - [ ] TODO Balance pass + tuning pass
 
-## Milestone 5 — UI/UX Pass 1 (MVP)
+## Milestone 5 â€” UI/UX Pass 1 (MVP)
 - [x] DONE UI pass-1 documentation (`docs/UI_SPEC.md`, `docs/UI_FLOW.md`, `docs/UI_TASKS.md`)
 - [x] DONE HUD runtime shell (HP text/bar, wave, run state, attack cooldown text)
 - [ ] TODO Skill cooldown indicators + potion charge UI binding
@@ -70,7 +70,7 @@
 - [ ] TODO UI state manager (panel stack + input ownership)
 - [ ] TODO Resolution/UI scale validation (1080p/1440p/21:9)
 
-## Milestone 6 — Playtest Readiness
+## Milestone 6 â€” Playtest Readiness
 - [x] DONE Editor menu automation to generate a minimal playable test scene
 - [x] DONE Runtime auto-wiring for wave templates (no manual drag-drop for wave list)
 - [x] DONE Playtest setup guide (`docs/PLAYTEST_SETUP.md`)
@@ -92,3 +92,4 @@
 - 2026-02-27 polish pass added smooth follow camera, attack telegraph, enemy hit feedback, runtime HUD shell, and playtest scene auto-wiring for those systems.
 - 2026-02-27 ForgeCore 2D combat stability pass: improved Physics2D melee reliability (deduped overlap hits), stabilized 2D enemy movement via FixedUpdate velocity application, and added `EnemyBrute2D` telegraphed heavy melee behavior.
 - 2026-02-27 late-night pivot pass added a dedicated 2D top-down runtime lane and one-click 2D playtest scene builder for immediate gameplay iteration.
+

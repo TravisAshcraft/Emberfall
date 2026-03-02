@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using UnityEngine;
 
 namespace Emberfall.Core
@@ -43,6 +43,12 @@ namespace Emberfall.Core
         public void ApplyDamage(int amount, Vector2 direction, GameObject source)
         {
             if (health == null)
+            {
+                return;
+            }
+
+            PlayerController2D player = GetComponentInParent<PlayerController2D>();
+            if (player != null && player.IsInvulnerable)
             {
                 return;
             }

@@ -252,3 +252,10 @@ Not claimed/left for follow-up:
 - Production art/animation integration in 2D.
 - 2D parity for advanced enemy variants and boss kits.
 - Dedicated death/victory screen UI beyond HUD state readout.
+
+## 2026-03-02 2D Dash Pass (Deadnode)
+- Implemented dash in PlayerController2D (Space key, distance/duration/cooldown tunables).
+- Added player i-frames during dash (iFrameDuration, default 0.2s).
+- Wired damage ignore during i-frames in Health2D.ApplyDamage.
+- Updated PlaytestHUD2D with Dash cooldown readout.
+- Next: Unity playtest validation + tuning dash feel against enemy attack cadence.
